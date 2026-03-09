@@ -100,7 +100,7 @@ jobs:
 
       - name: Setup Docker
         if: matrix.needs-docker
-        uses: docker/setup-docker-action@v4
+        uses: docker/setup-docker-action@v5
 
       - name: Cache NuGet packages
         uses: actions/cache@v5
