@@ -10,7 +10,7 @@
       "rollForward": false
     },
     "dotnetunused": {
-      "version": "1.2.0",
+      "version": "1.2.3",
       "commands": [
         "dotnet-unused"
       ],
